@@ -30,7 +30,7 @@ Fetch a prebuilt server binary from the
 ```sh
 mkdir -p bin
 curl -fsSL -o bin/mongreldb-server \
-  https://github.com/visorcraft/MongrelDB/releases/download/v0.70.3/mongreldb-server-linux-x64
+  https://github.com/visorcraft/MongrelDB/releases/download/v0.70.4/mongreldb-server-linux-x64
 chmod +x bin/mongreldb-server
 ```
 
